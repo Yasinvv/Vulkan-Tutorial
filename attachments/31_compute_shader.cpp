@@ -1,6 +1,5 @@
 // Sample by Sascha Willems
 // Contact: webmaster@saschawillems.de
-
 #include <algorithm>
 #include <array>
 #include <assert.h>
@@ -14,7 +13,7 @@
 #include <random>
 #include <stdexcept>
 #include <vector>
-
+#define VULKAN_HPP_NO_CONSTRUCTORS
 #if defined(__INTELLISENSE__) || !defined(USE_CPP20_MODULES)
 #	include <vulkan/vulkan_raii.hpp>
 #else
